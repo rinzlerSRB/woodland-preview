@@ -39,80 +39,131 @@
   </script>
   <script>document.documentElement.classList.add('js')</script>
   
-<style>.opening{display:none}.wl-intro .opening{z-index:400;pointer-events:auto;contain:strict;animation:.6s 4.2s forwards wl-safe;display:block;position:fixed;inset:0;overflow:hidden}.wl-opened .opening{pointer-events:none}.wl-done .opening{display:none}@keyframes wl-safe{to{opacity:0;visibility:hidden;pointer-events:none}}.opening>*{will-change:transform, opacity;position:absolute}.opening__lid{height:66%;left:0;right:0}.opening__lid--top{background:linear-gradient(#0a130f 0%,#0f1a14 75.7%,#0f1a1400 100%);top:0}.opening__lid--bot{background:linear-gradient(#0f1a1400 0%,#0f1a14 24.3%,#0b1511 100%);bottom:0}.opening__dawn{opacity:0;background:radial-gradient(70% 64%,#e2b87442,#c9965a1a 46%,#c9965a00 74%);height:60%;top:26.6%;left:0;right:0}.wl-go .opening__dawn{animation:1.8s cubic-bezier(.2,.7,.2,1) forwards wl-dawn}@keyframes wl-dawn{0%{opacity:0;transform:translateY(12.6%)scale(.94)}to{opacity:1;transform:none}}.opening__seam{opacity:0;background:linear-gradient(90deg,#f0d6a000,#f6e2b8f2 32%,#fff4dc 50%,#f6e2b8f2 68%,#f0d6a000);height:2px;margin-top:-1px;top:50%;left:0;right:0;transform:scaleX(0);box-shadow:0 0 18px 3px #f0c88273,0 0 60px 12px #e2aa5a38}.opening__brand.brand{color:#f2ece0;pointer-events:none;transform:translate(-50%, -50%) scale(var(--s,2.3));text-shadow:0 1px 2px #060c098c,0 2px 16px #060c0973;padding-bottom:14px;position:absolute;top:42%;left:50%}@media (width<=760px){.opening__brand.brand{--s:1.6}}.opening__clip{margin:-6px 0;padding:6px 0;display:block;overflow:hidden}.opening__clip>*{display:block}.opening__clip--l>*{transform:translate(104%)}.opening__clip--r{margin-right:-.2688rem}.opening__clip--r>*{transform:translate(-104%)}.wl-type .opening__clip>*{animation:.62s cubic-bezier(.16,1,.3,1) .1s forwards wl-out}@media (width<=760px){.opening__clip--r{margin-right:-.1638rem}}@keyframes wl-out{to{transform:none}}.opening__mark{display:block;position:relative}.opening__mark>span{position:absolute;inset:0;overflow:hidden}.opening__mark svg{width:100%;height:100%;position:absolute;inset:0}.opening__rise{transform:translateY(100%)}.opening__rise svg{transform:translateY(-100%)}.wl-go .opening__rise,.wl-go .opening__rise svg{animation:.62s cubic-bezier(.2,.75,.25,1) 40ms forwards wl-up}@keyframes wl-up{to{transform:none}}.opening__glint{opacity:0;width:42%;transform:translate(-100%)}.opening__glint svg{fill:#fff6df;color:#fff6df;width:238%;transform:translate(42%)}.wl-go .opening__glint{animation:.6s cubic-bezier(.45,0,.3,1) .42s forwards wl-glint}.wl-go .opening__glint svg{animation:.6s cubic-bezier(.45,0,.3,1) .42s forwards wl-glint-in}@keyframes wl-glint{0%{opacity:0;transform:translate(-100%)}25%{opacity:.9}70%{opacity:.75}to{opacity:0;transform:translate(238%)}}@keyframes wl-glint-in{0%{transform:translate(42%)}to{transform:translate(-100%)}}.opening__brand .brand__sub{opacity:0;transform:translate(-50%,7px)}.wl-type .opening__brand .brand__sub{animation:.5s cubic-bezier(.2,.7,.2,1) .28s forwards wl-sub}@keyframes wl-sub{to{opacity:1;transform:translate(-50%)}}.wl-opened .opening__seam{animation:.8s cubic-bezier(.2,.7,.2,1) forwards wl-seam}@keyframes wl-seam{0%{opacity:0;transform:scaleX(.05)}22%{opacity:1}34%{transform:scaleX(1)}to{opacity:0;transform:scaleX(1.06)}}.wl-opened .opening__lid{transition:transform 1s cubic-bezier(.7,0,.22,1) 50ms}.wl-opened .opening__lid--top{transform:translateY(-100%)}.wl-opened .opening__lid--bot{transform:translateY(100%)}.wl-opened .opening__dawn{animation:.7s ease-out forwards wl-dawn-out}@keyframes wl-dawn-out{0%{opacity:1;transform:none}to{opacity:0;transform:scale(1.25,.9)}}</style>
+<style>.opening{display:none}.wl-intro .opening{z-index:400;pointer-events:auto;contain:strict;animation:.6s 4.8s forwards wl-safe;display:block;position:fixed;inset:0;overflow:hidden}.wl-opened .opening{pointer-events:none}.wl-done .opening{display:none}@keyframes wl-safe{to{opacity:0;visibility:hidden;pointer-events:none}}.opening>*{will-change:transform, opacity;position:absolute}.opening__lid{height:66%;left:0;right:0}.opening__lid--top{background:linear-gradient(#0a130f 0%,#0f1a14 75.7%,#0f1a1400 100%);top:0}.opening__lid--bot{background:linear-gradient(#0f1a1400 0%,#0f1a14 24.3%,#0b1511 100%);bottom:0}.opening__dawn{opacity:0;background:radial-gradient(70% 64%,#e2b87442,#c9965a1a 46%,#c9965a00 74%);height:60%;animation:1.6s cubic-bezier(.2,.7,.2,1) 50ms both wl-dawn,2.6s ease-in-out 1.65s infinite alternate wl-swell;top:26.6%;left:0;right:0}@keyframes wl-dawn{0%{opacity:0;transform:translateY(12.6%)scale(.94)}to{opacity:1;transform:none}}@keyframes wl-swell{0%{opacity:1;transform:none}to{opacity:1;transform:scale(1.1,1.04)}}.opening__seam{opacity:0;background:linear-gradient(90deg,#f0d6a000,#f6e2b8f2 32%,#fff4dc 50%,#f6e2b8f2 68%,#f0d6a000);height:2px;margin-top:-1px;animation:3.4s cubic-bezier(.22,.6,.3,1) .55s both wl-horizon;top:50%;left:0;right:0;transform:scaleX(0);box-shadow:0 0 18px 3px #f0c88273,0 0 60px 12px #e2aa5a38}@keyframes wl-horizon{0%{opacity:0;transform:scaleX(0)}20%{opacity:.34}to{opacity:.46;transform:scaleX(.4)}}.opening__brand.brand{color:#f2ece0;pointer-events:none;transform:translate(-50%, -50%) scale(var(--s,2.3));text-shadow:0 1px 2px #060c098c,0 2px 16px #060c0973;padding-bottom:14px;position:absolute;top:42%;left:50%}@media (width<=760px){.opening__brand.brand{--s:1.6}}.opening__clip{margin:-6px 0;padding:6px 0;display:block;overflow:hidden}.opening__clip>*{display:block}.opening__clip--l>*{transform:translate(104%)}.opening__clip--r{margin-right:-.2688rem}.opening__clip--r>*{transform:translate(-104%)}@media (width<=760px){.opening__clip--r{margin-right:-.1638rem}}.wl-type .opening__clip>*{animation:.62s cubic-bezier(.16,1,.3,1) forwards wl-to}@keyframes wl-to{to{transform:none}}.opening__mark{display:block;position:relative}.opening__mark>span{position:absolute;inset:0;overflow:hidden}.opening__mark svg{width:100%;height:100%;position:absolute;inset:0}.opening__rise{transform:translateY(100%)}.opening__rise svg{transform:translateY(-100%)}.opening__rise,.opening__rise svg{animation:.62s cubic-bezier(.2,.75,.25,1) .25s both wl-to}.opening__glint{opacity:0;width:42%;transform:translate(-100%)}.opening__glint svg{fill:#fff6df;color:#fff6df;width:238%;transform:translate(42%)}.opening__glint{animation:.6s cubic-bezier(.45,0,.3,1) .66s both wl-glint}.opening__glint svg{animation:.6s cubic-bezier(.45,0,.3,1) .66s both wl-glint-in}@keyframes wl-glint{0%{opacity:0;transform:translate(-100%)}25%{opacity:.9}70%{opacity:.75}to{opacity:0;transform:translate(238%)}}@keyframes wl-glint-in{0%{transform:translate(42%)}to{transform:translate(-100%)}}.opening__brand .brand__sub{opacity:0;transform:translate(-50%,7px)}.wl-type .opening__brand .brand__sub{animation:.5s cubic-bezier(.2,.7,.2,1) .24s forwards wl-sub}@keyframes wl-sub{to{opacity:1;transform:translate(-50%)}}.wl-quick .opening__rise,.wl-quick .opening__rise svg{animation-duration:.45s;animation-delay:80ms}.wl-quick .opening__glint,.wl-quick .opening__glint svg{animation-delay:.4s}.wl-opened .opening__lid{transition:transform 1.1s cubic-bezier(.76,0,.24,1) 60ms}.wl-opened .opening__lid--top{transform:translateY(-100%)}.wl-opened .opening__lid--bot{transform:translateY(100%)}</style>
 <script>
 (function () {
   var d = document.documentElement, ok = false;
   try {
-    var ss = sessionStorage, ref = document.referrer, same = false;
-    try { same = !!ref && new URL(ref).origin === location.origin; } catch (e) {}
     var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
-    ok = !ss.getItem('wl-entered') && !same && !location.hash && (!nav || nav.type === 'navigate') &&
+    var kind = nav ? nav.type : 'navigate';
+    // a step inside this site (a link, the language switch, the logo) comes with a referrer under the site's root
+    var root = location.pathname.replace(/index\.html$/, '').replace(/en\/$/, ''), inside = false;
+    try { var r = new URL(document.referrer); inside = r.origin === location.origin && r.pathname.indexOf(root) === 0; } catch (e) {}
+    ok = (kind === 'reload' || (kind === 'navigate' && !inside)) && !location.hash &&
       !matchMedia('(prefers-reduced-motion: reduce)').matches;
-    ss.setItem('wl-entered', '1');
   } catch (e) {}
   if (!ok) return;
   d.classList.add('wl-intro');
-  var phone = matchMedia('(max-width: 760px)').matches;
-  // The scene starts with the first frame the visitor actually sees (the browser can hold its first frames back
-  // while the page starts up). From then: the earliest open; from the first rendered frame: when to stop waiting
-  // for the site's start-up and when to open regardless. A device slow to show anything gets the short version.
-  var MIN = phone ? 600 : 700, WORD = 720, SOFT = 1600, HARD = 2600;
-  var first = 0, go = 0, typed = 0, opened = false, img = null, decoded = false, api = window.__wlOpening = { open: open };
-  function type() { if (go && !typed) { typed = api.typed = performance.now(); d.classList.add('wl-type'); } }
-  function start() {
-    if (go) return;
-    go = api.go = performance.now();
-    if (go > 1800) { MIN = 360; WORD = 480; }     // a visitor who already waited for the first frame gets the short version
-    d.classList.add('wl-go');
-    try { document.fonts.load('470 16px "Fraunces Variable"', 'WOODLAND').then(type, type); } catch (e) { type(); }
-    setTimeout(type, 420);                            // the words come out by then whatever the font is doing
-  }
-  requestAnimationFrame(function () {
-    first = api.first = performance.now();
-    requestAnimationFrame(start);                     // the next frame comes once the first one is on its way to the screen
-    setTimeout(start, 1500);                          // and never later than this
-  });
+  var phone = matchMedia('(max-width: 760px)').matches, now = function () { return performance.now(); };
+  var quick = now() > 1500;                        // the page itself arrived late: no long brand moment on top
+  if (quick) d.classList.add('wl-quick');
+  // counted from the first frame on screen (the second animation frame: the first can take long to lay out a page
+  // this size): how long the words are seen, when to give up on them, when to stop waiting for the extras, when to
+  // open regardless; after opening: when the overlay goes, when deferred work may run
+  var SAY = quick ? 380 : 520, WORDLESS = 1500, SOFT = 2200, HARD = 3000, DONE = 2300, SETTLE = 2800;
+  var first = 0, go = 0, typed = 0, fontsDone = false, img = null, decoded = false, waits = [], calm = 0, lastF = 0, base = 0, due = 0;
   function el(q) { return document.querySelector(q); }
+  var api = window.__wlOpening = {
+    opened: false, settled: false,
+    // main.js: work that must not land inside the reveal runs once the page has settled
+    after: function (fn) { if (api.settled) fn(); else waits.push(fn); },
+    open: open,
+  };
+  function settle() {
+    if (api.settled) return;
+    api.settled = true; api.settledAt = now();
+    var w = waits; waits = [];
+    w.forEach(function (fn) { try { fn(); } catch (e) { setTimeout(function () { throw e; }); } });
+  }
+  // whatever happens to this controller (an error, a tab loaded in the background), the deferred work still starts,
+  // as the CSS fail-safe still releases the page; a reveal that plays settles well before this
+  setTimeout(settle, 10000);
+  // the words come out from behind the leaf, so never before it has begun to fill, however early their typeface is;
+  // words that come late (a busy start-up) are held for less, the visitor has been watching the leaf meanwhile
+  function type() {
+    if (typed || api.opened || now() - go >= WORDLESS) return;
+    typed = api.typed = Math.max(now(), go + 380);
+    SAY = Math.max(360, SAY - (typed - go - 380));
+    setTimeout(function () { d.classList.add('wl-type'); }, typed - now());
+  }
+  function start() {
+    go = api.go = now();
+    try {
+      // the stylesheet is in by now, so its typefaces are known: the wordmark's file first, then everything above the fold
+      document.fonts.load('470 16px "Fraunces Variable"', 'WOODLANDRESORT').then(function (f) { if (f && f.length) type(); else typed = -1; }, function () { typed = -1; });
+      document.fonts.ready.then(function () { fontsDone = true; }, function () { fontsDone = true; });
+    } catch (e) { typed = -1; fontsDone = true; }
+  }
+  function frame(t) {
+    if (!first) first = api.first = now();
+    else if (!go) start();
+    calm = lastF && t - lastF < 28 ? calm + 1 : 0;   // consecutive frames that came on time: the main thread is free
+    lastF = t;
+    check();
+    if (!api.opened) requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+  function check() {
+    if (api.opened || !go) return;
+    var t = now(), f = t - go;
+    if (!img) { img = el('[data-descent] [data-frame] img'); if (img) { var done = function () { decoded = true; }; img.decode ? img.decode().then(done, done) : (img.complete ? done() : img.addEventListener('load', done)); } }
+    var said = typed > 0 ? t - typed >= SAY : f >= (typed < 0 ? 900 : WORDLESS);
+    var started = !!el('.descent__title .ch');          // main.js has run its start-up (it split the headline)
+    // the photo and the site's start-up are essential; the typefaces get half a second more (a slow connection is
+    // not held for them); then it opens on the next frame that comes on time, or within a quarter second anyway
+    if (!base && decoded && (started || f >= SOFT)) base = t;
+    var ready = base && (fontsDone || t - base >= 500 || f >= SOFT);
+    if (said && ready && !due) due = t;
+    if (f >= HARD || (due && (calm >= 1 || t - due >= 250))) open();
+  }
+  (function poll() { if (api.opened) return; check(); setTimeout(poll, 120); })();   // also when frames are not coming
+  ['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(function (e) {   // any input: the visitor is in charge
+    addEventListener(e, function () { if (go) open(); }, { passive: true, capture: true });
+  });
+  // continue an element from wherever its CSS animation has it now (no jump) into the given end state
+  function carry(node, to, opts) {
+    if (!node || !node.animate) return null;
+    var cs = getComputedStyle(node), from = { transform: cs.transform, opacity: cs.opacity };
+    node.style.animation = 'none';
+    return node.animate([from].concat(to), opts);
+  }
   function open() {
-    if (opened) return;
-    opened = true;
-    api.opened = performance.now();
-    start();
+    if (api.opened) return;
+    api.opened = true; api.openedAt = now();
+    if (!go) start();
     var o = el('.opening'), ob = el('.opening__brand'), hb = el('.nav .brand'), ds = el('[data-descent]');
     if (ds) ds.classList.add('is-loaded');            // the hero's own entrance (main.js does the same once it runs)
-    // the wordmark flies into the header brand, the same lockup at its own size
+    // measure before anything changes: the wordmark flies into the header brand, the same lockup at its own size
+    var fly = null;
     if (ob && hb && ob.animate) {
       var b = hb.getBoundingClientRect(), s = parseFloat(getComputedStyle(ob).getPropertyValue('--s')) || 2.3;
       var r = ob.getBoundingClientRect(), k = b.width / (ob.offsetWidth || b.width);
       var dx = b.left + b.width / 2 - (r.left + r.width / 2), dy = b.top + b.height / 2 - (r.top + r.height / 2);
-      var a = ob.animate([{ transform: 'translate(-50%, -50%) scale(' + s + ')' },
-        { transform: 'translate(calc(-50% + ' + dx + 'px), calc(-50% + ' + dy + 'px)) scale(' + k + ')' }],
-        { duration: phone ? 820 : 900, easing: 'cubic-bezier(.65,.05,.25,1)', fill: 'forwards' });
-      a.onfinish = function () { d.classList.add('wl-brand'); ob.style.visibility = 'hidden'; };
+      fly = [{ transform: 'translate(-50%, -50%) scale(' + s + ')' },
+        { transform: 'translate(calc(-50% + ' + dx + 'px), calc(-50% + ' + dy + 'px)) scale(' + k + ')' }];
+    }
+    // the horizon flares to full width and fades as the halves part; the glow sinks away
+    carry(el('.opening__seam'), [{ transform: 'scaleX(1)', opacity: 1, offset: .3 }, { transform: 'scaleX(1.05)', opacity: 0 }],
+      { duration: 900, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'forwards' });
+    carry(el('.opening__dawn'), [{ transform: 'scale(1.3, .85)', opacity: 0 }], { duration: 750, easing: 'ease-out', fill: 'forwards' });
+    var wordless = !(typed > 0);                     // the words never came out: the header's brand fades in over the leaf
+    d.classList.add(wordless ? 'wl-wordless' : 'wl-type');
+    if (fly) {
+      var a = ob.animate(fly, { duration: phone ? 820 : 900, easing: 'cubic-bezier(.65,.05,.25,1)', fill: 'forwards' });
+      a.onfinish = function () {
+        d.classList.add('wl-brand');
+        if (wordless) ob.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 500, fill: 'forwards' }); else ob.style.visibility = 'hidden';
+      };
     } else d.classList.add('wl-brand');
     d.classList.add('wl-opened');
-    setTimeout(function () { d.classList.add('wl-brand', 'wl-done'); if (o) o.remove(); }, 1900);
+    setTimeout(function () { d.classList.add('wl-brand', 'wl-done'); if (o) o.remove(); }, DONE);
+    setTimeout(settle, SETTLE);
   }
-  function check() {
-    if (opened) return;
-    var now = performance.now(), t = now - (first || now), g = now - (go || now);
-    if (!img) { img = el('[data-descent] [data-frame] img'); if (img && img.decode) img.decode().then(function () { decoded = true; }, function () { decoded = true; }); }
-    var ready = decoded || (img && img.complete && img.naturalWidth > 0 && !img.decode);
-    var started = !!el('.descent__title .ch');          // the site has started (main.js split the headline)
-    var said = typed && now - typed >= WORD;           // the wordmark has finished saying its name
-    if (first && (t >= HARD || (go && g >= MIN && said && ready && (started || t >= SOFT)))) open();
-    else setTimeout(check, 50);
-  }
-  setTimeout(check, 50);
-  ['pointerdown', 'wheel', 'touchstart', 'keydown'].forEach(function (e) {   // any input: the visitor is in charge
-    addEventListener(e, function () { if (first) open(); }, { passive: true, capture: true });
-  });
 })();
 </script>
 
-  <script type="module" crossorigin src="/woodland-preview/assets/main-BpT-T5kt.js"></script>
-  <link rel="stylesheet" crossorigin href="/woodland-preview/assets/main-BVht41Pc.css">
+  <script type="module" crossorigin src="/woodland-preview/assets/main-TVTiKBhF.js"></script>
+  <link rel="stylesheet" crossorigin href="/woodland-preview/assets/main-p4nO2FEf.css">
 </head>
 <body class="page-home">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
