@@ -1,0 +1,1 @@
+var e=new URLSearchParams(location.search),t=document.documentElement.classList.contains(`is-lean`),n=e.get(`debug`)===`1`,r=t=>n&&e.get(t)===`1`,i=t=>n?e.get(t):null,a=t=>{let r=n&&e.has(t)?parseFloat(e.get(t)):NaN;return r>0&&r<=3?r:null};export{i as a,r as i,t as n,a as r,n as t};
